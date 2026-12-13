@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pwr2011.github.io/blog/sitemap.xml
