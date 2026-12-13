@@ -219,8 +219,6 @@
         <a class="brand" href="#top" data-i18n="brand">박진혁의 기록</a>
         <nav class="main" aria-label="주요 메뉴" data-i18n-aria="navLabel">
           <a href="#latest" data-i18n="navLatest">최신 글</a>
-          <a href="#topics" data-i18n="navTopics">주제</a>
-          <a href="#about" data-i18n="navAbout">소개</a>
         </nav>
         <div class="lang-toggle" role="group" aria-label="언어 선택 / Language">
           <button type="button" id="lang-ko" aria-pressed="true">한국어</button>
@@ -231,75 +229,12 @@
     </header>
 
     <main id="top" class="wrap">
-      <div class="intro">
-        <h1 data-i18n-html="heroTitle">생각과 배움을<br />차곡차곡 쌓아두는 곳</h1>
-        <p class="lede" data-i18n="heroLede">안녕하세요, 박진혁입니다. 개발하면서 배운 것, 새로 써본 도구, 영어 공부, 그리고 문득 떠오른 생각들을 이곳에 기록합니다. 링크를 받은 누구나 편하게 읽을 수 있는 공개 공간이에요.</p>
-      </div>
 
       <section class="block" id="latest" aria-labelledby="latest-title">
         <div class="sec-head">
           <h2 id="latest-title" data-i18n="latestTitle">최신 글</h2>
         </div>
         <p class="empty-note" data-i18n="emptyPosts">아직 글이 없습니다.</p>
-      </section>
-
-      <section class="block" id="topics" aria-labelledby="topics-title">
-        <div class="sec-head">
-          <h2 id="topics-title" data-i18n="topicsTitle">기록 주제</h2>
-          <p data-i18n="topicsSub">앞으로 이곳에 쌓일 이야기들입니다.</p>
-        </div>
-
-        <div class="filters" role="group" aria-label="주제 필터" data-i18n-aria="filterLabel">
-          <button type="button" data-filter="all" aria-pressed="true" data-i18n="filterAll">전체</button>
-          <button type="button" data-filter="dev" aria-pressed="false" data-i18n="filterDev">개발</button>
-          <button type="button" data-filter="ai" aria-pressed="false" data-i18n="filterAi">AI 도구</button>
-          <button type="button" data-filter="english" aria-pressed="false" data-i18n="filterEnglish">영어 공부</button>
-          <button type="button" data-filter="life" aria-pressed="false" data-i18n="filterLife">일상 생각</button>
-        </div>
-
-        <div class="topic" data-category="dev">
-          <h3 data-i18n="topicDevTitle">Android 개발 노트</h3>
-          <p data-i18n="topicDevDesc">앱을 만들며 만난 문제, 시스템 로그 분석, 출시 준비 과정까지. 삽질한 만큼 남기는 개발 기록입니다.</p>
-          <span class="soon" data-i18n="comingSoon">첫 글 준비 중</span>
-        </div>
-        <div class="topic" data-category="ai">
-          <h3 data-i18n="topicAiTitle">AI 도구 실험실</h3>
-          <p data-i18n="topicAiDesc">새로 나온 AI 도구와 에이전트를 직접 써보고, 실제로 쓸 만한지 솔직하게 정리합니다.</p>
-          <span class="soon" data-i18n="comingSoon">첫 글 준비 중</span>
-        </div>
-        <div class="topic" data-category="english">
-          <h3 data-i18n="topicEnTitle">영어 공부 기록</h3>
-          <p data-i18n="topicEnDesc">전화영어로 이어가는 회화 연습과, 공부하면서 건진 표현들을 모아둡니다.</p>
-          <span class="soon" data-i18n="comingSoon">첫 글 준비 중</span>
-        </div>
-        <div class="topic" data-category="life">
-          <h3 data-i18n="topicLifeTitle">일상 생각</h3>
-          <p data-i18n="topicLifeDesc">특별한 주제 없이, 문득 떠오른 생각과 요즘 관심사를 가볍게 적어두는 자리입니다.</p>
-          <span class="soon" data-i18n="topicLifeBadge">첫 글 공개됨</span>
-        </div>
-      </section>
-
-      <section class="block" id="about" aria-labelledby="about-title">
-        <div class="sec-head">
-          <h2 id="about-title" data-i18n="aboutTitle">소개</h2>
-        </div>
-        <div class="about-copy">
-          <div class="who">
-            <div class="initial" aria-hidden="true">박</div>
-            <div>
-              <h3 data-i18n="aboutName">박진혁</h3>
-              <p class="role" data-i18n="aboutRole">Android 개발자 · 기록하는 사람</p>
-            </div>
-          </div>
-          <p data-i18n="aboutCardDesc">앱을 만들고, 새 도구를 시험해보고, 배운 것을 글로 남기는 걸 좋아합니다. 이 페이지는 그 기록이 모이는 곳입니다.</p>
-          <p data-i18n="aboutP1">Android 앱 개발과 출시 준비를 꾸준히 이어가고 있고, AI와 소프트웨어 개발 동향을 챙겨보는 것이 일상입니다. 시스템 로그 분석처럼 깊이 파고드는 주제부터, 새로 나온 도구를 가볍게 써보는 일까지 폭넓게 관심이 많아요.</p>
-          <p data-i18n="aboutP2">영어 회화 공부도 몇 달째 이어가고 있습니다. 그래서 이 블로그는 한국어와 영어, 두 언어로 함께 운영합니다.</p>
-          <ul class="interest-list">
-            <li><strong data-i18n="interest1Title">만들기</strong><span data-i18n="interest1Desc">Android 앱 개발과 출시</span></li>
-            <li><strong data-i18n="interest2Title">탐구하기</strong><span data-i18n="interest2Desc">AI 에이전트와 개발 도구</span></li>
-            <li><strong data-i18n="interest3Title">이어가기</strong><span data-i18n="interest3Desc">영어 회화 공부와 기록 습관</span></li>
-          </ul>
-        </div>
       </section>
     </main>
 
