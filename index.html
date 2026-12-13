@@ -232,7 +232,61 @@
         <div class="sec-head">
           <h2 id="latest-title" data-i18n="latestTitle">최신 글</h2>
         </div>
-        <p class="empty-note" data-i18n="emptyPosts">아직 글이 없습니다.</p>
+        
+<article class="post" data-lang-block="ko">
+<h3>AI는 또 하나의 컴파일러일 뿐이다 — 그래서 어떤 개발자는 걱정해야 한다</h3>
+<p class="byline"><span class="author">jin</span><span aria-hidden="true">·</span><time datetime="2026-12-13">2026. 12. 13</time></p>
+<img src="cover-ai-compiler.jpg" alt="리누스 토르발스와 컴파일러 기어가 신경망으로 바뀌는 모습, 소프트웨어 아키텍처 다이어그램, 사라져가는 코드 리뷰 댓글, 점으로 흩어지는 작은 원숭이를 그린 일러스트" style="width:100%;height:auto;display:block;margin:0 0 28px" />
+<div class="body">
+<p>리눅스의 창시자 리누스 토르발스가 최근 한 말이 계속 머릿속에 남는다. AI는 그저 또 하나의 도구라는 것이다. 컴파일러가 사람들을 어셈블리 코드를 손으로 쓰는 일에서 해방시키고 생산성을 엄청나게 끌어올렸지만 프로그래머를 사라지게 만들지는 않았듯이, AI도 소프트웨어를 만드는 방식을 바꿀 뿐 소프트웨어 엔지니어라는 직업 자체를 없애지는 않는다는 얘기다. 그는 숫자까지 제시했다. 컴파일러가 프로그래밍 생산성을 대략 1,000배 높였다면, AI는 그 위에 10배 정도를 더한다는 것이다.</p>
+<p>나는 그 말에 동의한다. 그리고 이미 내 팀 안에서 그 변화가 일어나는 걸 보고 있다.</p>
+<h4>사라진 리뷰 댓글</h4>
+<p>나는 소프트웨어 회사에서 일한다. 동료 중 한 명은 예전에 코드 리뷰에서 거의 가독성에 대한 댓글만 남겼다. 변수 이름, 함수 이름, 코드가 따라가기 쉬운지 같은 것들 말이다. 그런데 요즘은 그런 댓글을 남기지 않는다.</p>
+<p>가독성이 절대적인 의미에서 중요하지 않게 됐기 때문은 아니다. 다만 예전만큼 중요하지 않게 됐기 때문이다. AI가 몇 초 만에 이름을 바꾸고, 포맷을 정리하고, 코드를 재구성할 수 있는 시대에 리뷰에서 변수 이름을 두고 논쟁하는 건 인쇄술 시대에 손글씨를 두고 논쟁하는 것처럼 느껴지기 시작한다. 예전에 우리의 주의를 잡아먹던 디테일들이 도구 속으로 흡수되고 있는 것이다.</p>
+<p>컴파일러가 정확히 그랬다. 이제 아무도 레지스터 할당을 리뷰하지 않는다. 루프를 손으로 어떻게 펼쳐야 하는지 논쟁하지도 않는다. 컴파일러가 기술적 디테일을 가져갔고, 개발자는 한 단계 위로 올라갔다. 아키텍처로, 설계로, 소프트웨어가 실제로 무엇을 해야 하는지를 결정하는 일로.</p>
+<h4>“당신은 코드 몽키가 아니다”</h4>
+<p>이 주장은 요즘 레딧 곳곳에서 보인다. ConcerningThirst라는 사용자의 바이럴 댓글이 단도직입적으로 말했다. “당신은 소프트웨어 엔지니어다. 소프트웨어를 엔지니어링하는 사람이지, 코드 몽키가 아니다.” 코딩은 원래 소프트웨어를 만들기 위한 도구였을 뿐이고, AI는 드릴이 곡괭이를 대체했듯 그저 더 나은 추상화라는 주장이다. 결론은 이렇다. 새로운 도구로 한계를 밀어붙이거나, 그럴 사람들에게 길을 비켜주거나.</p>
+<p>다른 스레드들도 경험에서 같은 얘기를 한다. 한 시니어 엔지니어는 AI가 코드와 테스트, 문서를 쓰는 데는 극도로 뛰어나지만 그건 소프트웨어 엔지니어링의 아주 낮은 층위라고 썼다. 어려운 부분은 새벽 2시에 무언가 터졌을 때 데이터베이스와 인프라, 애플리케이션, 네트워크가 어떻게 얽혀 있는지를 이해하는 일이다. 또 다른 인기 글은 작은 제품과 CRUD 앱은 AI가 이미 많은 걸 해낼 수 있지만, 큰 시스템이 어려운 이유는 비즈니스 로직, 분산 시스템, 보안, 확장성, 레거시 때문이지 개발자가 코드를 빨리 못 쳐서가 아니라고 말한다. “AI는 더 빨리 만들게 도와줄 수 있다. 하지만 무엇을, 왜 만들어야 하는지에 대한 이해를 대체하지는 못한다.”</p>
+<h4>그렇다면 누가 걱정해야 하나</h4>
+<p>내 생각은 이렇다. 대체되고 있는 사람들은 “진짜” 소프트웨어 엔지니어가 아니다. 다만 이 문장은 그 의미를 정직하게 받아들일 때만 위안이 된다. 당신의 가치가 전부 상세한 티켓을 한 줄씩 코드로 번역하는 일이었다면, 그렇다. 그 일은 정확히 새로운 컴파일러가 먹어치우는 일이다. 우리 팀 리뷰에서 이름 짓기 댓글이 사라진 것도 그 층위의 일이 눈앞에서 자동화되고 있기 때문이다.</p>
+<p>하지만 그 위 층위의 일은 줄어들지 않는다. 오히려 늘어나고 있다. 누군가는 여전히 아키텍처를 결정해야 한다. 누군가는 AI의 자신만만한 답이 틀렸을 때 그걸 알아챌 만큼 시스템을 깊이 이해해야 한다. 누군가는 프로덕션이 터졌을 때 책임을 져야 한다. 토르발스 본인도 이 선을 긋는다. 시스템을 이해하는 사람은 도구에게 좋은 코드를 쓰게 할 수 있고, 이해하지 못하는 사람은 그럴 수 없다고.</p>
+<p>컴파일러는 프로그래밍을 끝내지 않았다. 특정한 종류의 프로그래밍을 끝냈고, 나머지 모두를 이전에는 불가능했던 것을 만들 수 있게 해방시켰다. AI도 같은 일을 하고 있다고 생각한다. 무엇을 만들지 결정하고, 어떻게 맞물리는지 설계하고, 왜 깨지는지 이해하는 창의적인 일은 여전히 우리의 몫이다.</p>
+<p>우리 각자에게 던져진 질문은 단순하다. 우리는 엔지니어인가, 아니면 그저 컴파일러의 조수였을 뿐인가?</p>
+<h4>출처</h4>
+<p><a href="https://www.theregister.com/software/2025/11/18/linus-torvalds-vibe-coding-is-fine-but-not-for-production/2708038">The Register — 컴파일러 같은 도구로서의 AI에 대한 리누스 토르발스의 발언</a><br/>
+<a href="https://alexsavio.github.io/torvalds-ai-is-a-tool-not-a-replacement.html">Torvalds on AI: “당신의 코드는 원래 100% 컴파일러가 썼다”</a><br/>
+<a href="https://streamentry.github.io/toward-less/en/posts/software-engineering-is-not-typing-code/">Software Engineering Is Not Typing Code — 레딧 “코드 몽키” 바이럴 댓글에 대해</a><br/>
+<a href="https://www.ndtvprofit.com/trending/companies-only-realise-after-damage-is-done-engineer-on-microsoft-outage-and-why-ai-won-t-replace-programmers-12342080/amp/1">NDTV Profit — AI와 시스템 복잡성에 대한 시니어 엔지니어의 레딧 글</a><br/>
+<a href="https://www.moneycontrol.com/news/trends/don-t-stop-learn-more-man-says-ai-won-t-replace-developers-urges-upskilling-14033718.html">Moneycontrol — 레딧 글: “AI는 더 빨리 만들게 도와줄 뿐, 무엇을 만들지에 대한 이해를 대체하지 못한다”</a></p>
+</div>
+</article>
+<article class="post" data-lang-block="en" hidden>
+<h3>AI Is Just Another Compiler — and That’s Exactly Why Some Developers Should Worry</h3>
+<p class="byline"><span class="author">jin</span><span aria-hidden="true">·</span><time datetime="2026-12-13">Dec 13, 2026</time></p>
+<img src="cover-ai-compiler.jpg" alt="Illustration of Linus Torvalds, a compiler gear turning into a neural network, a software architecture diagram, fading code-review comments, and a small monkey dissolving into dots" style="width:100%;height:auto;display:block;margin:0 0 28px" />
+<div class="body">
+<p>Linus Torvalds, the creator of Linux, recently said something that stuck with me: AI is just another tool. The same way compilers freed people from writing assembly code by hand and increased productivity enormously — without making programmers go away — AI will change how we write software, not whether software engineers exist. He even put numbers on it: compilers made programming maybe a thousand times more productive; AI adds something like ten times on top of that.</p>
+<p>I agree with him. And I can already see it happening in my own team.</p>
+<h4>The comments that disappeared</h4>
+<p>I work at a software company. One of my colleagues used to leave code-review comments almost exclusively about readability — variable names, function names, whether a piece of code was easy to follow. Lately, he doesn’t leave those comments anymore.</p>
+<p>Not because readability stopped mattering in some absolute sense. But because it matters less than it used to. When an AI can rename, reformat, and restructure code in seconds, arguing about a variable name in review starts to feel like arguing about handwriting in the age of the printing press. The details that used to consume our attention are being absorbed by the tool.</p>
+<p>That is exactly what compilers did. Nobody reviews register allocation anymore. Nobody argues about how a loop should be unrolled by hand. The compiler took the technical details, and developers moved up a level: to architecture, to design, to deciding what the software should actually do.</p>
+<h4>“You are not a code monkey”</h4>
+<p>This argument is everywhere on Reddit right now. A viral comment by user ConcerningThirst put it bluntly: “You are a software engineer, you engineer software, you are not a code monkey.” The claim is that coding was only ever a tool for building software — a historical accident of how we talked to machines — and AI is simply a better abstraction, the way drills replaced pickaxes. Either push the boundaries with the new tools, the comment concludes, or make way for those who will.</p>
+<p>Other threads make the same point from experience. A senior engineer wrote that AI is extremely good at writing code, tests, and docs — but that this is a very low layer of software engineering. The hard part is understanding how database, infrastructure, application, and network interact when something breaks at 2 a.m. Another popular post argues that for small products and CRUD apps AI can already do a lot, but large systems are hard because of business logic, distributed systems, security, scalability, and legacy — not because developers can’t type code fast enough. “AI can help you build faster,” it says. “It doesn’t replace understanding what to build and why.”</p>
+<h4>So who should worry?</h4>
+<p>Here is my take. The people being replaced are not “real” software engineers — but that sentence is only comforting if we’re honest about what it means. If your entire value was translating a detailed ticket into code, line by line, then yes: that job is exactly what the new compiler eats. The naming comments disappeared from my team’s reviews because that layer of work is being automated in front of us.</p>
+<p>But the work above that layer is not shrinking — it’s growing. Someone still has to decide the architecture. Someone still has to understand the system deeply enough to know when the AI’s confident answer is wrong. Someone still has to take responsibility when production breaks. Torvalds himself draws this line: people who understand systems will prompt tools to write good code; people who don’t, won’t.</p>
+<p>Compilers didn’t end programming. They ended a certain kind of programming, and freed everyone else to build things that were previously impossible. I think AI is doing the same. The creative work — deciding what to build, designing how it fits together, understanding why it breaks — is still ours.</p>
+<p>The question for each of us is simple: are we the engineer, or were we only ever the compiler’s assistant?</p>
+<h4>Sources</h4>
+<p><a href="https://www.theregister.com/software/2025/11/18/linus-torvalds-vibe-coding-is-fine-but-not-for-production/2708038">The Register — Linus Torvalds on AI as a tool like compilers</a><br/>
+<a href="https://alexsavio.github.io/torvalds-ai-is-a-tool-not-a-replacement.html">Torvalds on AI: “100% of your code was always written by compilers”</a><br/>
+<a href="https://streamentry.github.io/toward-less/en/posts/software-engineering-is-not-typing-code/">Software Engineering Is Not Typing Code — on the viral Reddit “code monkey” comment</a><br/>
+<a href="https://www.ndtvprofit.com/trending/companies-only-realise-after-damage-is-done-engineer-on-microsoft-outage-and-why-ai-won-t-replace-programmers-12342080/amp/1">NDTV Profit — senior engineer’s Reddit post on AI and system complexity</a><br/>
+<a href="https://www.moneycontrol.com/news/trends/don-t-stop-learn-more-man-says-ai-won-t-replace-developers-urges-upskilling-14033718.html">Moneycontrol — Reddit post: “AI can help you build faster; it doesn’t replace understanding what to build”</a></p>
+</div>
+</article>
       </section>
     </main>
 
@@ -261,7 +315,7 @@
           metaStartLabel: "시작", metaTopicsLabel: "기록 주제", metaTopicsValue: "4가지", metaLangLabel: "언어",
           heroAlt: "밤 창가 책상 위에 펼쳐진 노트와 커피 한 잔, 스마트폰을 그린 일러스트",
           heroCaption: "밤에 정리하는 오늘의 생각들",
-          latestTitle: "최신 글", latestSub: "가장 최근에 남긴 기록입니다.", emptyPosts: "아직 글이 없습니다.", 영어로도 함께 나눕니다. 언어를 바꿔가며 읽는 재미도 이 공간의 작은 즐거움이 되면 좋겠습니다. 천천히, 그러나 꾸준히 쌓아가 보겠습니다.",
+          latestTitle: "최신 글", latestSub: "가장 최근에 남긴 기록입니다.", emptyPosts: "아직 글이 없습니다.",
           readMore: "계속 읽기", readLess: "접기",
           topicsTitle: "기록 주제", topicsSub: "앞으로 이곳에 쌓일 이야기들입니다.",
           filterLabel: "주제 필터",
@@ -302,7 +356,7 @@
           metaStartLabel: "Since", metaTopicsLabel: "Topics", metaTopicsValue: "4 areas", metaLangLabel: "Languages",
           heroAlt: "Illustration of an open notebook, a cup of coffee, and a smartphone on a desk by a night window",
           heroCaption: "Sorting out today's thoughts, late at night",
-          latestTitle: "Latest post", latestSub: "The most recent entry.", emptyPosts: "No posts yet.", but steadily, I'll keep stacking things up.",
+          latestTitle: "Latest post", latestSub: "The most recent entry.", emptyPosts: "No posts yet.",
           readMore: "Keep reading", readLess: "Show less",
           topicsTitle: "Topics", topicsSub: "What will pile up here over time.",
           filterLabel: "Topic filter",
@@ -368,6 +422,7 @@
           if (dict[key] != null) el.setAttribute("alt", dict[key]);
         });
 
+        document.querySelectorAll("[data-lang-block]").forEach(function(el){el.hidden = el.getAttribute("data-lang-block")!==lang;});
         document.getElementById("lang-ko").setAttribute("aria-pressed", String(lang === "ko"));
         document.getElementById("lang-en").setAttribute("aria-pressed", String(lang === "en"));
         updateReadLabel();
