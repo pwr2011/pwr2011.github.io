@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>jin's blog</title>
+<link>https://pwr2011.github.io/</link>
+<description>Thoughts on software, AI tools, and building things — in Korean and English.</description>
+<language>en</language>
+<item>
+<title>AI Is Just Another Compiler — and That's Exactly Why Some Developers Should Worry</title>
+<link>https://pwr2011.github.io/?lang=en</link>
+<guid>https://pwr2011.github.io/?lang=en#ai-compiler</guid>
+<pubDate>Sun, 13 Dec 2026 08:00:00 GMT</pubDate>
+<description>Linus Torvalds says AI is a tool like the compiler. My colleague's readability comments disappeared, Reddit says code monkeys are the ones being replaced — here's my take.</description>
+</item>
+</channel></rss>
