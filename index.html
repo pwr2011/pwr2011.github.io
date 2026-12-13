@@ -92,22 +92,12 @@
          어떤 데이터도 수집되지 않습니다. (가짜 ID를 넣지 마세요)
          ID를 넣으면 gtag.js가 자동으로 로드되어 수집이 시작됩니다.
          ============================================================ -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-W4QHYGGD7X"></script>
     <script>
-      window.SITE_CONFIG = {
-        gaMeasurementId: "G-W4QHYGGD7X" /* ← 여기에 측정 ID 입력 (예: "G-ABC1234567") */
-      };
-      (function () {
-        var id = window.SITE_CONFIG.gaMeasurementId.trim();
-        if (!/^G-[A-Z0-9]+$/i.test(id)) return; // ID가 없으면 아무것도 로드하지 않음
-        var s = document.createElement("script");
-        s.async = true;
-        s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id);
-        document.head.appendChild(s);
-        window.dataLayer = window.dataLayer || [];
-        window.gtag = function () { window.dataLayer.push(arguments); };
-        window.gtag("js", new Date());
-        window.gtag("config", id);
-      })();
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-W4QHYGGD7X');
     </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
