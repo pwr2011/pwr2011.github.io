@@ -248,32 +248,7 @@
         <div class="sec-head">
           <h2 id="latest-title" data-i18n="latestTitle">최신 글</h2>
         </div>
-
-        <article class="post" id="featured-post">
-          <h3 data-i18n="postTitle">이 공간을 시작하며</h3>
-          <p class="byline">
-            <span class="avatar" aria-hidden="true">박</span>
-            <span class="author" data-i18n="postAuthor">박진혁</span>
-            <span aria-hidden="true">·</span>
-            <time datetime="2026-12-13">2026. 12. 13</time>
-            <span aria-hidden="true">·</span>
-            <span data-i18n="postReadTime">읽는 데 약 2분</span>
-          </p>
-          <div class="body">
-            <p data-i18n="postP1">머릿속에만 머물던 생각은 금방 흩어집니다. 그래서 내 생각과 배운 것들을 한곳에 모아둘 작은 공간을 만들기로 했어요. 거창한 목표보다는, 떠오른 것을 그때그때 적어두는 습관을 만드는 것이 먼저입니다.</p>
-            <div class="more">
-              <p data-i18n="postP2">여기에는 Android 앱을 만들며 부딪힌 문제와 해결 과정, 새로 나온 AI 도구를 직접 써본 후기, 꾸준히 이어가는 영어 공부 기록, 그리고 일상에서 문득 떠오른 생각들이 올라올 예정입니다. 잘 다듬어진 글도 있겠지만, 짧은 메모 같은 글도 있을 거예요.</p>
-              <p data-i18n="postP3">한국어로 쓰고, 영어로도 함께 나눕니다. 언어를 바꿔가며 읽는 재미도 이 공간의 작은 즐거움이 되면 좋겠습니다. 천천히, 그러나 꾸준히 쌓아가 보겠습니다.</p>
-            </div>
-          </div>
-          <div class="tags">
-            <span class="tag" data-i18n="postTag1">시작</span>
-            <span class="tag" data-i18n="postTag2">일상 생각</span>
-          </div>
-          <button type="button" class="read-btn" id="read-toggle" aria-expanded="false">
-            <span data-i18n="readMore">계속 읽기</span><span class="chev" aria-hidden="true">▾</span>
-          </button>
-        </article>
+        <p class="empty-note" data-i18n="emptyPosts">아직 글이 없습니다.</p>
       </section>
 
       <section class="block" id="topics" aria-labelledby="topics-title">
@@ -362,7 +337,7 @@
           metaStartLabel: "시작", metaTopicsLabel: "기록 주제", metaTopicsValue: "4가지", metaLangLabel: "언어",
           heroAlt: "밤 창가 책상 위에 펼쳐진 노트와 커피 한 잔, 스마트폰을 그린 일러스트",
           heroCaption: "밤에 정리하는 오늘의 생각들",
-          latestTitle: "최신 글", latestSub: "가장 최근에 남긴 기록입니다.",
+          latestTitle: "최신 글", latestSub: "가장 최근에 남긴 기록입니다.", emptyPosts: "아직 글이 없습니다.",
           postTag1: "시작", postTag2: "일상 생각",
           postTitle: "이 공간을 시작하며", postAuthor: "박진혁", postReadTime: "읽는 데 약 2분",
           postP1: "머릿속에만 머물던 생각은 금방 흩어집니다. 그래서 내 생각과 배운 것들을 한곳에 모아둘 작은 공간을 만들기로 했어요. 거창한 목표보다는, 떠오른 것을 그때그때 적어두는 습관을 만드는 것이 먼저입니다.",
@@ -408,7 +383,7 @@
           metaStartLabel: "Since", metaTopicsLabel: "Topics", metaTopicsValue: "4 areas", metaLangLabel: "Languages",
           heroAlt: "Illustration of an open notebook, a cup of coffee, and a smartphone on a desk by a night window",
           heroCaption: "Sorting out today's thoughts, late at night",
-          latestTitle: "Latest post", latestSub: "The most recent entry.",
+          latestTitle: "Latest post", latestSub: "The most recent entry.", emptyPosts: "No posts yet.",
           postTag1: "Beginning", postTag2: "Everyday thoughts",
           postTitle: "Starting this space", postAuthor: "Jinhyeok Park", postReadTime: "About a 2-minute read",
           postP1: "Thoughts that stay only in your head scatter quickly. So I decided to make a small place to gather my thoughts and the things I learn. Rather than a grand goal, the first step is building the habit of writing things down as they come.",
@@ -500,7 +475,7 @@
       /* 읽기 펼치기 */
       var post = document.getElementById("featured-post");
       var readBtn = document.getElementById("read-toggle");
-      readBtn.addEventListener("click", function () {
+      if (readBtn && post) readBtn.addEventListener("click", function () {
         readOpen = !readOpen;
         post.classList.toggle("open", readOpen);
         readBtn.setAttribute("aria-expanded", String(readOpen));
