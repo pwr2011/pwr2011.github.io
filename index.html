@@ -241,7 +241,8 @@
       <div class="wrap bar">
         <a class="brand" href="#top" data-i18n="brand">jin's blog</a>
         <nav class="main" aria-label="주요 메뉴" data-i18n-aria="navLabel">
-          <a href="#latest" data-i18n="navLatest">최신 글</a>
+          <a href="#thoughts" data-i18n="catThoughts">생각</a>
+          <a href="#lectures" data-i18n="catLectures">바이브 코딩 강의</a>
         </nav>
         <div class="lang-toggle" role="group" aria-label="언어 선택 / Language">
           <button type="button" id="lang-ko" aria-pressed="true">한국어</button>
@@ -253,9 +254,9 @@
 
     <main id="top" class="wrap">
 
-      <section class="block" id="latest" aria-labelledby="latest-title">
+      <section class="block" id="thoughts" aria-labelledby="latest-title">
         <div class="sec-head">
-          <h2 id="latest-title" data-i18n="latestTitle">최신 글</h2>
+          <h2 id="latest-title" data-i18n="thoughtsTitle">생각</h2>
         </div>
         
 <article class="post" data-lang-block="ko">
@@ -313,6 +314,13 @@
 </div>
 </article>
       </section>
+
+      <section class="block" id="lectures" aria-labelledby="lectures-title">
+        <div class="sec-head">
+          <h2 id="lectures-title" data-i18n="lecturesTitle">바이브 코딩 강의</h2>
+        </div>
+        <p class="empty-note" data-i18n="lecturesEmpty">강의 시리즈를 준비 중입니다. 비개발자가 AI로 소프트웨어를 만들 때 꼭 알아야 할 기술 지식을 하나씩 다룹니다.</p>
+      </section>
     </main>
 
     <footer class="site">
@@ -332,7 +340,7 @@
           _locale: "ko_KR",
           brand: "jin's blog",
           navLabel: "주요 메뉴",
-          navLatest: "최신 글", navTopics: "주제", navAbout: "소개",
+          navLatest: "최신 글", catThoughts: "생각", catLectures: "바이브 코딩 강의", lecturesTitle: "바이브 코딩 강의", lecturesEmpty: "강의 시리즈를 준비 중입니다. 비개발자가 AI로 소프트웨어를 만들 때 꼭 알아야 할 기술 지식을 하나씩 다룹니다.", thoughtsTitle: "생각", navTopics: "주제", navAbout: "소개",
           heroKicker: "개인 블로그 · Personal Blog",
           heroTitle: "생각과 배움을<br />차곡차곡 쌓아두는 곳",
           heroLede: "안녕하세요, jin입니다. 개발하면서 배운 것, 새로 써본 도구, 영어 공부, 그리고 문득 떠오른 생각들을 이곳에 기록합니다. 링크를 받은 누구나 편하게 읽을 수 있는 공개 공간이에요.",
@@ -373,7 +381,7 @@
           _locale: "en_US",
           brand: "jin's blog",
           navLabel: "Main menu",
-          navLatest: "Latest", navTopics: "Topics", navAbout: "About",
+          navLatest: "Latest", catThoughts: "Thoughts", catLectures: "Vibe Coding Lectures", lecturesTitle: "Vibe Coding Lectures", lecturesEmpty: "A lecture series is in the works: the technical knowledge non-developers actually need when building software with AI, one topic at a time.", thoughtsTitle: "Thoughts", navTopics: "Topics", navAbout: "About",
           heroKicker: "Personal Blog · 개인 블로그",
           heroTitle: "A place to stack up<br />thoughts &amp; learnings",
           heroLede: "Hi, I'm jin. This is where I record what I learn while building software, the new tools I try, my English study, and thoughts that cross my mind. It's a public space — anyone with the link is welcome to read along.",
